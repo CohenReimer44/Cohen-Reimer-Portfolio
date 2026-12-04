@@ -35,7 +35,7 @@ for (let depth = 1; depth <= 64; depth += 1) {
   layer.setAttribute("role", "presentation");
   layer.setAttribute("inert", "");
   layer.style.setProperty("--title-depth", `${depth * -1}px`);
-  layer.style.setProperty("--title-depth-color", "var(--orange)");
+  layer.style.setProperty("--title-depth-color", "var(--logo-depth)");
   heroTitleObject.insertBefore(layer, titleFace);
 }
 

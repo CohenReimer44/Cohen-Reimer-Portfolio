@@ -7,8 +7,38 @@
       name="description"
       content="The portfolio of Cohen Reimer — image-maker, animator, and creative explorer."
     />
-    <meta name="theme-color" content="#110e12" />
+    <meta name="theme-color" content="#07131a" />
     <title>Cohen Reimer — Selected Works</title>
+    <script>
+      (() => {
+        const themes = ["ocean-sunset", "desert-dawn", "alpine-film", "neon-coast", "cinema-noir", "tropical-air", "arctic-gold", "afterglow", "citrus-pop", "violet-hour", "cherry-chrome", "blueprint", "moss-and-melon", "mono-pop", "saffron-plum", "lagoon-coral"];
+        const previous = sessionStorage.getItem("portfolio-theme");
+        const available = themes.filter((theme) => theme !== previous);
+        const theme = available[Math.floor(Math.random() * available.length)];
+        sessionStorage.setItem("portfolio-theme", theme);
+        document.documentElement.dataset.theme = theme;
+
+        const themeColors = {
+          "ocean-sunset": "#07131a",
+          "desert-dawn": "#171014",
+          "alpine-film": "#10171a",
+          "neon-coast": "#081526",
+          "cinema-noir": "#0d0d0c",
+          "tropical-air": "#082027",
+          "arctic-gold": "#0b171e",
+          "afterglow": "#17121e",
+          "citrus-pop": "#11120b",
+          "violet-hour": "#170d26",
+          "cherry-chrome": "#200b12",
+          "blueprint": "#041f3d",
+          "moss-and-melon": "#122019",
+          "mono-pop": "#101014",
+          "saffron-plum": "#211228",
+          "lagoon-coral": "#062b32"
+        };
+        document.querySelector('meta[name="theme-color"]')?.setAttribute("content", themeColors[theme]);
+      })();
+    </script>
     <link rel="icon" type="image/png" sizes="512x512" href="favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
