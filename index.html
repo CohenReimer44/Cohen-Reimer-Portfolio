@@ -7,7 +7,7 @@
       name="description"
       content="The portfolio of Cohen Reimer — image-maker, animator, and creative explorer."
     />
-    <meta name="theme-color" content="#f3f0e8" />
+    <meta name="theme-color" content="#110e12" />
     <title>Cohen Reimer — Selected Works</title>
     <link rel="icon" type="image/png" sizes="512x512" href="favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -21,6 +21,13 @@
   </head>
   <body>
     <header class="topbar">
+      <svg class="spectrum-filter" aria-hidden="true">
+        <filter id="spectrum-warp" x="-20%" y="-100%" width="140%" height="300%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.007 0.055" numOctaves="2" seed="12" result="noise" />
+          <feDisplacementMap in="SourceGraphic" in2="noise" scale="30" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+      </svg>
+      <div class="hero-spectrum" aria-hidden="true"></div>
       <a class="wordmark" href="#home" aria-label="Cohen Reimer home">CR<span>®</span></a>
       <span class="availability"><i></i> OPEN TO GOOD PROJECTS</span>
       <a class="contact-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=reimercohen@gmail.com" target="_blank" rel="noopener noreferrer">CONTACT ME <span>↗</span></a>
@@ -62,7 +69,7 @@
             <h2 class="work-title" aria-live="polite" aria-atomic="true">
               <span class="work-title-filter">SELECTED</span>
               <span class="work-title-accent">WORK</span>
-              <sup>30</sup>
+              <sup>43</sup>
             </h2>
           </div>
           <p>A mix of drawings,<br />motion &amp; identity.</p>
@@ -71,7 +78,7 @@
         <nav class="filters" aria-label="Filter projects by category">
           <button class="filter-button" data-filter="video" data-title="VIDEO" aria-pressed="false">VIDEO <span>04</span></button>
           <button class="filter-button" data-filter="design" data-title="DESIGN" aria-pressed="false">DESIGN <span>08</span></button>
-          <button class="filter-button" data-filter="photo" data-title="PHOTO" aria-pressed="false">PHOTO <span>01</span></button>
+          <button class="filter-button" data-filter="photo" data-title="PHOTO" aria-pressed="false">PHOTO <span>14</span></button>
           <button class="filter-button" data-filter="drawing" data-title="DRAWING" aria-pressed="false">DRAWING <span>14</span></button>
           <button class="filter-button" data-filter="animation" data-title="ANIMATION" aria-pressed="false">ANIMATION <span>03</span></button>
         </nav>
@@ -280,17 +287,108 @@
           </article>
           <article class="project-card" data-category="drawing">
             <div class="artwork image-art">
-              <span class="art-label">PHOTOGRAPHY / 01</span>
+              <span class="art-label">DRAWING / 14</span>
               <img src="drawing/IMG_7001.jpeg" alt="Close-up blue-toned expressive portrait" loading="lazy" decoding="async" />
             </div>
-            <div class="project-info"><div><h3>Expressive Portrait</h3><span>PHOTOGRAPHY</span></div><span class="project-type">PHOTO</span></div>
+            <div class="project-info"><div><h3>Expressive Portrait</h3><span>DRAWING</span></div><span class="project-type">ARTWORK</span></div>
+          </article>
+          <article class="project-card" data-category="photo">
+            <div class="artwork image-art">
+              <span class="art-label">PHOTOGRAPHY / 01</span>
+              <img src="photo/IMG_8331.jpeg" alt="Black-and-white portrait with dramatic light and texture" loading="lazy" decoding="async" />
+            </div>
+            <div class="project-info"><div><h3>Dramatic Light Portrait</h3><span>PHOTOGRAPHY</span></div><span class="project-type">PHOTO</span></div>
           </article>
           <article class="project-card" data-category="photo">
             <div class="artwork image-art">
               <span class="art-label">PHOTOGRAPHY / 02</span>
-              <img src="photo/IMG_8331.jpeg" alt="Black-and-white portrait with dramatic light and texture" loading="lazy" decoding="async" />
+              <img src="photo/P1079388.jpg" alt="Warm lights and a Christmas tree seen through a nighttime window" loading="lazy" decoding="async" />
             </div>
-            <div class="project-info"><div><h3>Dramatic Light Portrait</h3><span>PHOTOGRAPHY</span></div><span class="project-type">PHOTO</span></div>
+            <div class="project-info"><div><h3>Window at Night</h3><span>PHOTOGRAPHY</span></div><span class="project-type">PHOTO</span></div>
+          </article>
+          <article class="project-card" data-category="photo">
+            <div class="artwork image-art">
+              <span class="art-label">PHOTOGRAPHY / 03</span>
+              <img src="photo/P1079425.jpg" alt="House illuminated by holiday lights beneath a dark blue sky" loading="lazy" decoding="async" />
+            </div>
+            <div class="project-info"><div><h3>House Lights</h3><span>PHOTOGRAPHY</span></div><span class="project-type">PHOTO</span></div>
+          </article>
+          <article class="project-card" data-category="photo">
+            <div class="artwork image-art">
+              <span class="art-label">PHOTOGRAPHY / 04</span>
+              <img src="photo/P1079514.jpg" alt="Holiday lights tracing the roofline of a house at night" loading="lazy" decoding="async" />
+            </div>
+            <div class="project-info"><div><h3>Roofline Glow</h3><span>PHOTOGRAPHY</span></div><span class="project-type">PHOTO</span></div>
+          </article>
+          <article class="project-card" data-category="photo">
+            <div class="artwork image-art">
+              <span class="art-label">PHOTOGRAPHY / 05</span>
+              <img src="photo/P1079685.jpg" alt="Close-up holiday lights with warm bokeh and lens flares" loading="lazy" decoding="async" />
+            </div>
+            <div class="project-info"><div><h3>Light &amp; Flare</h3><span>PHOTOGRAPHY</span></div><span class="project-type">PHOTO</span></div>
+          </article>
+          <article class="project-card" data-category="photo">
+            <div class="artwork image-art">
+              <span class="art-label">PHOTOGRAPHY / 06</span>
+              <img src="photo/P1079731.jpg" alt="Front view of a home outlined with holiday lights at night" loading="lazy" decoding="async" />
+            </div>
+            <div class="project-info"><div><h3>Holiday Facade</h3><span>PHOTOGRAPHY</span></div><span class="project-type">PHOTO</span></div>
+          </article>
+          <article class="project-card" data-category="photo">
+            <div class="artwork image-art">
+              <span class="art-label">PHOTOGRAPHY / 07</span>
+              <img src="photo/P1079792.jpg" alt="Warm holiday lights wrapped around porch columns" loading="lazy" decoding="async" />
+            </div>
+            <div class="project-info"><div><h3>Porch Lights</h3><span>PHOTOGRAPHY</span></div><span class="project-type">PHOTO</span></div>
+          </article>
+          <article class="project-card" data-category="photo">
+            <div class="artwork image-art">
+              <span class="art-label">PHOTOGRAPHY / 08</span>
+              <img src="photo/P1078429.jpg" alt="Person standing by the water with a city skyline at night" loading="lazy" decoding="async" />
+            </div>
+            <div class="project-info"><div><h3>Waterfront Portrait</h3><span>PHOTOGRAPHY</span></div><span class="project-type">PHOTO</span></div>
+          </article>
+          <article class="project-card" data-category="photo">
+            <div class="artwork image-art">
+              <span class="art-label">PHOTOGRAPHY / 09</span>
+              <img src="photo/P1078480.jpg" alt="Cyclist on a city stairway at night" loading="lazy" decoding="async" />
+            </div>
+            <div class="project-info"><div><h3>Stairway Cyclist</h3><span>PHOTOGRAPHY</span></div><span class="project-type">PHOTO</span></div>
+          </article>
+          <article class="project-card" data-category="photo">
+            <div class="artwork image-art">
+              <span class="art-label">PHOTOGRAPHY / 10</span>
+              <img src="photo/P1078515.jpg" alt="Neon-green portrait on a city street at night" loading="lazy" decoding="async" />
+            </div>
+            <div class="project-info"><div><h3>Neon Portrait</h3><span>PHOTOGRAPHY</span></div><span class="project-type">PHOTO</span></div>
+          </article>
+          <article class="project-card" data-category="photo">
+            <div class="artwork image-art">
+              <span class="art-label">PHOTOGRAPHY / 11</span>
+              <img src="photo/P1078527.jpg" alt="Figure looking across a city street at night" loading="lazy" decoding="async" />
+            </div>
+            <div class="project-info"><div><h3>City After Dark</h3><span>PHOTOGRAPHY</span></div><span class="project-type">PHOTO</span></div>
+          </article>
+          <article class="project-card" data-category="photo">
+            <div class="artwork image-art">
+              <span class="art-label">PHOTOGRAPHY / 12</span>
+              <img src="photo/P1078537.jpg" alt="Downtown building with illuminated signage at night" loading="lazy" decoding="async" />
+            </div>
+            <div class="project-info"><div><h3>Neon Skyline</h3><span>PHOTOGRAPHY</span></div><span class="project-type">PHOTO</span></div>
+          </article>
+          <article class="project-card" data-category="photo">
+            <div class="artwork image-art">
+              <span class="art-label">PHOTOGRAPHY / 13</span>
+              <img src="photo/P1078606.jpg" alt="Cyclists crossing a brightly lit downtown street at night" loading="lazy" decoding="async" />
+            </div>
+            <div class="project-info"><div><h3>Downtown Crossing</h3><span>PHOTOGRAPHY</span></div><span class="project-type">PHOTO</span></div>
+          </article>
+          <article class="project-card" data-category="photo">
+            <div class="artwork image-art">
+              <span class="art-label">PHOTOGRAPHY / 14</span>
+              <img src="photo/P1078628.jpg" alt="Black-and-white night portrait of a cyclist on Dundas Street" loading="lazy" decoding="async" />
+            </div>
+            <div class="project-info"><div><h3>Dundas at Night</h3><span>PHOTOGRAPHY</span></div><span class="project-type">PHOTO</span></div>
           </article>
         </div>
         <dialog class="lightbox" aria-label="Portfolio work viewer">
