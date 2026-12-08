@@ -278,6 +278,8 @@ lightbox.addEventListener("close", () => {
 
 filterButtons.forEach((button) => {
   button.addEventListener("click", () => {
+    projectGrid.hidden = false;
+
     filterButtons.forEach((item) => {
       const isActive = item === button;
       item.classList.toggle("is-active", isActive);

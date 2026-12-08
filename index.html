@@ -7,38 +7,8 @@
       name="description"
       content="The portfolio of Cohen Reimer — image-maker, animator, and creative explorer."
     />
-    <meta name="theme-color" content="#07131a" />
+    <meta name="theme-color" content="#050505" />
     <title>Cohen Reimer — Selected Works</title>
-    <script>
-      (() => {
-        const themes = ["ocean-sunset", "desert-dawn", "alpine-film", "neon-coast", "cinema-noir", "tropical-air", "arctic-gold", "afterglow", "citrus-pop", "violet-hour", "cherry-chrome", "blueprint", "moss-and-melon", "mono-pop", "saffron-plum", "lagoon-coral"];
-        const previous = sessionStorage.getItem("portfolio-theme");
-        const available = themes.filter((theme) => theme !== previous);
-        const theme = available[Math.floor(Math.random() * available.length)];
-        sessionStorage.setItem("portfolio-theme", theme);
-        document.documentElement.dataset.theme = theme;
-
-        const themeColors = {
-          "ocean-sunset": "#07131a",
-          "desert-dawn": "#171014",
-          "alpine-film": "#10171a",
-          "neon-coast": "#081526",
-          "cinema-noir": "#0d0d0c",
-          "tropical-air": "#082027",
-          "arctic-gold": "#0b171e",
-          "afterglow": "#17121e",
-          "citrus-pop": "#11120b",
-          "violet-hour": "#170d26",
-          "cherry-chrome": "#200b12",
-          "blueprint": "#041f3d",
-          "moss-and-melon": "#122019",
-          "mono-pop": "#101014",
-          "saffron-plum": "#211228",
-          "lagoon-coral": "#062b32"
-        };
-        document.querySelector('meta[name="theme-color"]')?.setAttribute("content", themeColors[theme]);
-      })();
-    </script>
     <link rel="icon" type="image/png" sizes="512x512" href="favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -60,7 +30,8 @@
       <div class="hero-spectrum" aria-hidden="true"></div>
       <a class="wordmark" href="#home" aria-label="Cohen Reimer home">CR<span>®</span></a>
       <span class="availability"><i></i> OPEN TO GOOD PROJECTS</span>
-      <a class="contact-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=reimercohen@gmail.com" target="_blank" rel="noopener noreferrer">CONTACT ME <span>↗</span></a>
+      <a class="latest-tab" href="#latest-work">LATEST WORK <span>↘</span></a>
+      <a class="contact-link" href="#contact">CONTACT ME <span>↗</span></a>
     </header>
 
     <main>
@@ -94,6 +65,32 @@
         <div class="hero-doodle" aria-hidden="true">✳</div>
       </section>
 
+      <section class="latest-feature" id="latest-work" aria-labelledby="latest-work-title">
+        <div class="latest-feature-heading">
+          <span class="eyebrow">LATEST WORK / 2026</span>
+          <h2 id="latest-work-title">Fresh off<br /><span>the timeline.</span></h2>
+        </div>
+        <a
+          class="latest-feature-card"
+          href="https://www.youtube.com/watch?v=MK_vQflORLs"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Watch Olunix Launch Video on YouTube"
+        >
+          <img
+            src="https://img.youtube.com/vi/MK_vQflORLs/maxresdefault.jpg"
+            alt="Olunix Launch Video thumbnail"
+            fetchpriority="high"
+          />
+          <span class="latest-feature-play" aria-hidden="true">▶</span>
+          <span class="latest-feature-meta">
+            <span>NEW RELEASE / VIDEO</span>
+            <strong>Olunix Launch Video</strong>
+            <span class="latest-feature-watch">WATCH FILM <i>↗</i></span>
+          </span>
+        </a>
+      </section>
+
       <section class="work-section" id="work">
         <div class="section-heading">
           <div>
@@ -108,14 +105,44 @@
         </div>
 
         <nav class="filters" aria-label="Filter projects by category">
-          <button class="filter-button" data-filter="video" data-title="VIDEO" aria-pressed="false">VIDEO <span>05</span></button>
-          <button class="filter-button" data-filter="design" data-title="DESIGN" aria-pressed="false">DESIGN <span>08</span></button>
-          <button class="filter-button" data-filter="photo" data-title="PHOTO" aria-pressed="false">PHOTO <span>14</span></button>
-          <button class="filter-button" data-filter="drawing" data-title="DRAWING" aria-pressed="false">DRAWING <span>14</span></button>
-          <button class="filter-button" data-filter="animation" data-title="ANIMATION" aria-pressed="false">ANIMATION <span>03</span></button>
+          <button class="filter-button" data-filter="video" data-title="VIDEO" aria-label="Show video work, 5 projects" aria-pressed="false">
+            <span class="filter-art">
+              <span class="filter-record" aria-hidden="true"><span>VIEW<br />WORK</span></span>
+              <span class="filter-sleeve"><img src="https://img.youtube.com/vi/MK_vQflORLs/hqdefault.jpg" alt="" loading="lazy" decoding="async" /></span>
+            </span>
+            <span class="filter-name">VIDEO <small>05</small></span>
+          </button>
+          <button class="filter-button" data-filter="design" data-title="DESIGN" aria-label="Show design work, 8 projects" aria-pressed="false">
+            <span class="filter-art">
+              <span class="filter-record" aria-hidden="true"><span>VIEW<br />WORK</span></span>
+              <span class="filter-sleeve"><img src="design/IMG_0041.png" alt="" loading="lazy" decoding="async" /></span>
+            </span>
+            <span class="filter-name">DESIGN <small>08</small></span>
+          </button>
+          <button class="filter-button" data-filter="photo" data-title="PHOTO" aria-label="Show photography work, 14 projects" aria-pressed="false">
+            <span class="filter-art">
+              <span class="filter-record" aria-hidden="true"><span>VIEW<br />WORK</span></span>
+              <span class="filter-sleeve"><img src="photo/IMG_8331.jpeg" alt="" loading="lazy" decoding="async" /></span>
+            </span>
+            <span class="filter-name">PHOTO <small>14</small></span>
+          </button>
+          <button class="filter-button" data-filter="drawing" data-title="DRAWING" aria-label="Show drawing work, 14 projects" aria-pressed="false">
+            <span class="filter-art">
+              <span class="filter-record" aria-hidden="true"><span>VIEW<br />WORK</span></span>
+              <span class="filter-sleeve"><img src="drawing/IMG_0153.jpeg" alt="" loading="lazy" decoding="async" /></span>
+            </span>
+            <span class="filter-name">DRAWING <small>14</small></span>
+          </button>
+          <button class="filter-button" data-filter="animation" data-title="ANIMATION" aria-label="Show animation work, 3 projects" aria-pressed="false">
+            <span class="filter-art">
+              <span class="filter-record" aria-hidden="true"><span>VIEW<br />WORK</span></span>
+              <span class="filter-sleeve"><img src="design/IMG_0159.jpeg" alt="" loading="lazy" decoding="async" /></span>
+            </span>
+            <span class="filter-name">ANIMATION <small>03</small></span>
+          </button>
         </nav>
 
-        <div class="project-grid" aria-live="polite">
+        <div class="project-grid" aria-live="polite" hidden>
           <article class="project-card" data-category="video" data-video-src="https://www.youtube.com/embed/MK_vQflORLs">
             <div class="artwork video-art">
               <img src="https://img.youtube.com/vi/MK_vQflORLs/hqdefault.jpg" alt="" loading="lazy" decoding="async" />
@@ -444,16 +471,58 @@
             <span class="about-spark">✳</span>
             <p>I’m Cohen Reimer, a multidisciplinary creative based in Lincoln, Ontario.</p>
             <p>My work spans illustration, drawing, animation, photography, and visual identity. I develop ideas into clear, engaging visuals for digital and print.</p>
-            <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=reimercohen@gmail.com" target="_blank" rel="noopener noreferrer" class="contact-cta" aria-label="Email Cohen Reimer at reimercohen@gmail.com">
-              <span class="contact-cta-label">CONTACT ME</span>
-              <span class="contact-cta-email">reimercohen@gmail.com</span>
-              <span class="contact-cta-arrow" aria-hidden="true">↗</span>
-            </a>
-            <label class="phone-field">
-              PHONE
-              <input type="text" value="905-324-3865" aria-label="Phone number" readonly />
-            </label>
           </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="contact-intro">
+          <span class="eyebrow">HAVE A PROJECT IN MIND?</span>
+          <h2 id="contact-title">CONTACT<br /><span>ME!</span></h2>
+          <p>Good things start with a quick hello.</p>
+        </div>
+        <div class="contact-pile" role="group" aria-label="Contact options">
+          <div class="contact-paper" aria-hidden="true">
+            <span>CR / STUDIO NOTES</span>
+            <strong>IDEA → IMAGE → MOTION</strong>
+            <span>FILE 026 / 2026</span>
+          </div>
+          <div class="contact-card contact-card--tablet" aria-hidden="true">
+            <span class="contact-card-topline">CR / CREATIVE STUDIO <span>01</span></span>
+            <div class="contact-screen">
+              <span>MAKE SOMETHING GOOD.</span>
+              <i></i><i></i><i></i>
+            </div>
+            <span class="contact-card-caption">IDEAS WELCOME HERE</span>
+          </div>
+          <a
+            class="contact-card contact-card--email"
+            href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=reimercohen@gmail.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Email Cohen Reimer at reimercohen@gmail.com"
+          >
+            <span class="contact-card-topline">EMAIL / 01 <span>↗</span></span>
+            <span class="contact-card-icon" aria-hidden="true">✉</span>
+            <strong>Start a conversation.</strong>
+            <span class="contact-card-detail">reimercohen@gmail.com</span>
+          </a>
+          <a class="contact-card contact-card--phone" href="tel:+19053243865" aria-label="Call Cohen Reimer at 905-324-3865">
+            <span class="contact-card-topline">PHONE / 02 <span>↗</span></span>
+            <span class="contact-card-icon" aria-hidden="true">✆</span>
+            <strong>905-324-3865</strong>
+            <span class="contact-card-caption">GIVE ME A CALL</span>
+          </a>
+          <a
+            class="contact-card contact-card--note"
+            href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=reimercohen@gmail.com&amp;su=Project%20inquiry"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="contact-card-topline">PROJECT NOTE <span>✳</span></span>
+            <strong>Have a good one in mind?</strong>
+            <span class="contact-card-caption">LET’S MAKE SOMETHING ↗</span>
+          </a>
         </div>
       </section>
     </main>
