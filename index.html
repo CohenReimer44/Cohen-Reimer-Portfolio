@@ -31,7 +31,7 @@
       <a class="wordmark" href="#home" aria-label="Cohen Reimer home">CR<span>®</span></a>
       <span class="availability"><i></i> OPEN TO GOOD PROJECTS</span>
       <a class="latest-tab" href="#latest-work">LATEST WORK <span>↘</span></a>
-      <a class="contact-link" href="#contact">CONTACT ME <span>↗</span></a>
+      <a class="contact-link" href="#contact-form">CONTACT ME <span>↗</span></a>
     </header>
 
     <main>
@@ -529,56 +529,48 @@
           <h2 id="contact-title">CONTACT<br /><span>ME!</span></h2>
           <p>Good things start with a quick hello.</p>
         </div>
-        <div class="contact-pile" role="group" aria-label="Contact options">
-          <div class="contact-paper" aria-hidden="true">
-            <span>CR / STUDIO NOTES</span>
-            <strong>IDEA → IMAGE → MOTION</strong>
-            <span>FILE 026 / 2026</span>
+        <form
+          class="contact-form"
+          id="contact-form"
+          action="https://formsubmit.co/reimercohen@gmail.com"
+          method="POST"
+        >
+          <div class="contact-form-heading">
+            <span>PROJECT INQUIRY / 01</span>
+            <span aria-hidden="true">✳</span>
           </div>
-          <div class="contact-card contact-card--tablet" aria-hidden="true">
-            <span class="contact-card-topline">CR / CREATIVE STUDIO <span>01</span></span>
-            <div class="contact-screen">
-              <span>MAKE SOMETHING GOOD.</span>
-              <i></i><i></i><i></i>
-            </div>
-            <span class="contact-card-caption">IDEAS WELCOME HERE</span>
+          <input type="hidden" name="_subject" value="New project inquiry from Cohen Reimer portfolio" />
+          <input type="hidden" name="_template" value="table" />
+          <div class="contact-fields">
+            <label class="contact-field">
+              <span>YOUR NAME</span>
+              <input type="text" name="name" autocomplete="name" placeholder="Name" required />
+            </label>
+            <label class="contact-field">
+              <span>EMAIL ADDRESS</span>
+              <input type="email" name="email" autocomplete="email" placeholder="you@example.com" required />
+            </label>
+            <label class="contact-field contact-field--wide">
+              <span>PHONE NUMBER <small>OPTIONAL</small></span>
+              <input type="tel" name="phone" autocomplete="tel" placeholder="(555) 123-4567" />
+            </label>
+            <label class="contact-field contact-field--wide">
+              <span>TELL ME ABOUT THE JOB</span>
+              <textarea name="job" rows="5" placeholder="What are you working on?" required></textarea>
+            </label>
           </div>
-          <a
-            class="contact-card contact-card--email"
-            href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=reimercohen@gmail.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Email Cohen Reimer at reimercohen@gmail.com"
-          >
-            <span class="contact-card-topline">EMAIL / 01 <span>↗</span></span>
-            <span class="contact-card-icon" aria-hidden="true">✉</span>
-            <strong>Start a conversation.</strong>
-            <span class="contact-card-detail">reimercohen@gmail.com</span>
-          </a>
-          <a class="contact-card contact-card--phone" href="tel:+19053243865" aria-label="Call Cohen Reimer at 905-324-3865">
-            <span class="contact-card-topline">PHONE / 02 <span>↗</span></span>
-            <span class="contact-card-icon" aria-hidden="true">✆</span>
-            <strong>905-324-3865</strong>
-            <span class="contact-card-caption">GIVE ME A CALL</span>
-          </a>
-          <a
-            class="contact-card contact-card--note"
-            href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=reimercohen@gmail.com&amp;su=Project%20inquiry"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <span class="contact-card-topline">PROJECT NOTE <span>✳</span></span>
-            <strong>Have a good one in mind?</strong>
-            <span class="contact-card-caption">LET’S MAKE SOMETHING ↗</span>
-          </a>
-        </div>
+          <div class="contact-form-footer">
+            <span>I’LL BE IN TOUCH SOON.</span>
+            <button type="submit">SEND INQUIRY <span aria-hidden="true">↗</span></button>
+          </div>
+        </form>
       </section>
     </main>
 
     <footer class="footer">
       <a class="footer-mark" href="#home">CR<span>®</span></a>
       <span>MADE WITH CURIOSITY BY COHEN REIMER</span>
-      <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=reimercohen@gmail.com" target="_blank" rel="noopener noreferrer">CONTACT ME ↗</a>
+      <a href="#contact-form">CONTACT ME ↗</a>
       <span class="copyright">© 2026</span>
     </footer>
   </body>
