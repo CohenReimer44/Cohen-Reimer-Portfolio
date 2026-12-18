@@ -237,7 +237,7 @@ projectCards.forEach((card) => {
       media.preload = "auto";
     } else if (image) {
       media = document.createElement("img");
-      media.src = image.currentSrc || image.src;
+      media.src = image.dataset.fullSrc || image.currentSrc || image.src;
       media.alt = title;
     } else {
       throw new Error(`No preview media found for portfolio work: ${title}`);
